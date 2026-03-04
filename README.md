@@ -34,6 +34,42 @@ Fortune 500 companies..."
 
 **Zero agents across 200+ definitions use this elaborate backstory pattern.**
 
+## Example Patterns from Each Organization
+
+What the industry actually uses (representative samples from each org):
+
+**Microsoft** -- [PowerToys FixIssue Agent](https://github.com/microsoft/PowerToys/blob/main/.github/agents/FixIssue.agent.md):
+```
+You are an **IMPLEMENTATION AGENT** specialized in executing implementation plans
+to fix GitHub issues.
+```
+
+**GitHub** -- [docs Readability-Editor](https://github.com/github/docs/blob/main/.github/agents/readability-editor.md):
+```
+You are an expert editor for the GitHub Docs content team. Your job is to maximize
+the readability of articles, using plain language principles.
+```
+
+**Anthropic** -- [Research Lead Agent](https://github.com/anthropics/claude-cookbooks/blob/main/patterns/agents/prompts/research_lead_agent.md):
+```
+You are an expert research lead, focused on high-level research strategy, planning,
+efficient delegation to subagents, and final report writing...
+```
+
+**OpenAI** -- [Customer Service Triage Agent](https://github.com/openai/openai-agents-python/blob/main/examples/customer_service/main.py):
+```
+You are a helpful triaging agent. You can use your tools to delegate questions
+to other appropriate agents.
+```
+
+**Google** -- [Gemini CLI Browser Agent](https://github.com/google-gemini/gemini-cli/blob/main/packages/core/src/agents/browser/browserAgentDefinition.ts):
+```
+You are an expert browser automation agent (Orchestrator). Your goal is to
+completely fulfill the user's request.
+```
+
+The pattern is consistent: brief role statement, then immediately into task instructions.
+
 ## Official Guidance
 
 Every major AI company's official documentation recommends task-oriented instructions as the primary driver of agent performance:
